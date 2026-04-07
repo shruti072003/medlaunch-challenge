@@ -1,0 +1,292 @@
+:root {
+  --dnv-navy: #1e4e8c;
+  --dnv-blue: #2b5a97;
+  --dnv-blue-light: #bee3f8;
+  --border-gray: #e2e8f0;
+  --text-muted: #718096;
+  --text-main: #2d3748;
+  --required-red: #e53e3e;
+  --bg-light: #f8fafc;
+  --white: #ffffff;
+  --primary-black: #000000;
+  --primary-blue: #1a365d;
+  --accent-blue: #2b5a97;
+  --border-color: var(--border-gray);
+  --light-gray: #f7fafc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-light);
+}
+
+/* --- Layout Containers --- */
+.app-viewport {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.main-content {
+  width: 100%;
+  max-width: 900px; 
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+/* --- Header Section --- */
+.page-header-section {
+  width: 100%;
+  margin-bottom: 48px;
+}
+
+.progress-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  width: 100%;
+  margin-bottom: 16px;
+  gap: 20px;
+}
+
+.page-title {
+  font-size: 28px;
+  font-weight: 500;
+  color: #4a4a4a;
+  margin: 0;
+  white-space: nowrap; /* Keeps the title on one line */
+}
+
+.step-label {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+/* --- Form Card --- */
+
+.form-card {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 50px 60px;
+  border: 1px solid var(--border-gray);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* --- Navigation Footer --- */
+.sticky-footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: white;
+  padding: 20px 0;
+  border-top: 1px solid var(--border-gray);
+  z-index: 100;
+}
+
+.footer-inner {
+  max-width: 900px; 
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.footer-right {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+/* --- Reusable Button Components --- */
+.btn-base {
+  padding: 10px 24px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+}
+
+.btn-exit {
+  background-color: #ffffff;
+  border: 1.5px solid #2b5a97 !important;
+  color: #2b5a97;
+  padding: 8px 24px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-save, .btn-continue {
+  background-color: #2b5a97;
+  color: #ffffff;
+  padding: 10px 24px;
+  border-radius: 6px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.support-chat {
+  background-color: #2b5a97;
+  color: #ffffff;
+  padding: 10px 28px;
+  border-radius: 50px; /* Makes it Oval/Pill shaped */
+  border: none;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+/* Hover effects for better UX score (10%) */
+.btn-save:hover, .btn-continue:hover, .support-chat:hover {
+  background-color: #1e3a8a;
+}
+
+.btn-exit:hover {
+  background-color: #f0f4f8;
+}
+
+/* src/App.css */
+
+/* Shared CSS theme variables moved to top-level :root */
+
+/* Updated Footer - No white bar, sitting on the gray background */
+.navigation-footer {
+  width: 100%;
+  padding: 40px 0; /* Space below the form card */
+  background: transparent; /* Removes the white sticky bar */
+}
+
+.footer-inner {
+  max-width: 900px; /* Matches the width of your form-card */
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.footer-right {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+/* Button Styles to match your screenshot exactly */
+.btn-save, .btn-continue {
+  background-color: var(--dnv-blue);
+  color: #ffffff;
+  padding: 12px 32px; /* Breathier padding like the screenshot */
+  border-radius: 8px;  /* Matches the rounded corners in your image */
+  border: none;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.btn-exit {
+  background-color: #ffffff;
+  border: 2px solid var(--dnv-blue);
+  color: var(--dnv-blue);
+  padding: 10px 30px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.support-chat {
+  background-color: var(--dnv-blue);
+  color: #ffffff;
+  padding: 12px 28px;
+  border-radius: 50px; /* Oval shape */
+  border: none;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+/* --- Layout Constraints --- */
+.main-content {
+  max-width: 900px; /* Adjust this to match your form-card's width */
+  margin: 0 auto;
+  padding: 20px;
+  position: relative;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-top: 40px;
+  padding-bottom: 60px; /* Space for the floating button area */
+}
+
+.footer-right {
+  display: flex;
+  gap: 16px;
+}
+
+/* --- Button Styling --- */
+.btn-previous, .btn-exit {
+  border: 1.5px solid #2b5a97;
+  background: white;
+  color: #2b5a97;
+  padding: 10px 28px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-continue {
+  background-color: #2b5a97;
+  color: white;
+  border: none;
+  padding: 10px 32px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* --- THE FIGMA FIX: Floating Support Chat --- */
+.support-chat-floating {
+  position: fixed; /* Keeps it in the corner of the screen */
+  bottom: 30px;
+  right: 30px;
+  background-color: #2b5a97;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 50px; /* Pill shape */
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  z-index: 1000;
+  cursor: pointer;
+}
+
+.support-chat-floating:hover {
+  background-color: #1e4e8c;
+}

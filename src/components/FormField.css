@@ -1,0 +1,38 @@
+.form-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.field-label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--text-main);
+}
+
+.required-star {
+  color: var(--required-red);
+}
+
+.field-control input {
+  width: 100%;
+  height: 40px;
+  padding: 8px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.field-control input:focus {
+  outline: none;
+  border-color: var(--accent-blue);
+}
+
+.error-message {
+  color: var(--required-red);
+  font-size: 12px;
+  margin-top: 4px;
+}

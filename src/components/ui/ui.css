@@ -1,0 +1,255 @@
+:root {
+  --dnv-navy: #1e4e8c;
+  --dnv-blue: #2b5a97;
+  --dnv-blue-light: #bee3f8;
+  --border-gray: #e2e8f0;
+  --text-muted: #718096;
+  --text-main: #2d3748;
+  --required-red: #e53e3e;
+}
+
+.ui-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.ui-field-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.ui-required-star {
+  color: var(--required-red);
+  margin-left: 4px;
+}
+
+.ui-field-control {
+  width: 100%;
+}
+
+.ui-field-control input,
+.ui-field-control select,
+.ui-field-control textarea,
+.ui-date-picker {
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid var(--border-gray);
+  border-radius: 8px;
+  background-color: #ffffff;
+  font-size: 14px;
+  color: var(--text-main);
+  box-sizing: border-box;
+}
+
+.ui-field-control input:focus,
+.ui-field-control select:focus,
+.ui-field-control textarea:focus {
+  outline: none;
+  border-color: var(--dnv-blue);
+  box-shadow: 0 0 0 1px rgba(43, 90, 151, 0.2);
+}
+
+.ui-field-control select {
+  appearance: none;
+  padding: 0 12px;
+}
+
+.ui-field-control textarea {
+  min-height: 120px;
+  padding: 12px;
+}
+
+.ui-error-message {
+  color: var(--required-red);
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.has-error .ui-field-control input,
+.has-error .ui-field-control select,
+.has-error .ui-field-control textarea {
+  border-color: var(--required-red);
+}
+
+.ui-date-picker {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 0 44px 0 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border-gray);
+  min-height: 44px;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+.ui-hidden-date-picker {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+  z-index: 10;
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: transparent;
+}
+
+.ui-date-display {
+  font-size: 14px;
+  color: var(--text-muted);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.ui-date-display.has-value {
+  color: var(--text-main);
+}
+
+.ui-date-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.ui-date-icon * {
+  pointer-events: none;
+}
+
+.ui-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.ui-tag-outline {
+  background: #ffffff;
+  color: var(--dnv-blue);
+  border: 1px solid var(--dnv-blue);
+}
+
+.ui-tag-solid {
+  background: var(--dnv-blue);
+  color: #ffffff;
+  border: 1px solid var(--dnv-blue);
+}
+
+.ui-tag-delete {
+  border: none;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+}
+
+.ui-review-accordion {
+  border: 1px solid var(--border-gray);
+  border-radius: 8px;
+  background: #ffffff;
+  overflow: hidden;
+  margin-bottom: 24px;
+}
+
+.ui-accordion-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 18px;
+  background-color: var(--dnv-navy);
+  color: #ffffff;
+}
+
+.ui-accordion-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.ui-accordion-icon {
+  font-size: 12px;
+}
+
+.ui-accordion-edit {
+  border: none;
+  background: transparent;
+  color: #ffffff;
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.ui-accordion-body {
+  padding: 18px 20px 24px;
+}
+
+.ui-review-row {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 16px;
+  align-items: start;
+  padding: 14px 0;
+  border-bottom: 1px solid #edf2f7;
+}
+
+.ui-review-row:last-child {
+  border-bottom: none;
+}
+
+.ui-review-label {
+  color: var(--text-muted);
+  font-size: 13px;
+  font-weight: 600;
+  padding-top: 2px;
+}
+
+.ui-review-value {
+  color: var(--text-main);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.ui-review-tag-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ui-review-pill-outline {
+  border: 1px solid var(--dnv-blue);
+  color: var(--dnv-blue);
+  background: #ffffff;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.ui-blue-date-list {
+  color: var(--dnv-blue);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.6;
+  word-break: break-word;
+}
